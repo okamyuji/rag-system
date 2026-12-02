@@ -1,8 +1,8 @@
 # RAG Service依存関係（Ollama専用・Python 3.13対応）
 fastapi==0.165.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 pydantic==2.14.4
-httpx==0.28.1
+httpx==0.29.0
 loguru==0.8.0
 sqlalchemy==2.1.9
 psycopg==3.3.9
