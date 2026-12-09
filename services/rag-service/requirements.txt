@@ -1,10 +1,10 @@
 # RAG Service依存関係（Ollama専用・Python 3.13対応）
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn==0.55.0
 pydantic==2.14.4
 httpx==0.29.0
 loguru==0.8.0
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 psycopg==3.3.9
 psycopg-binary==3.3.9
 tiktoken==0.14.0
