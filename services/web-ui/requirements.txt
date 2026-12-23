@@ -6,7 +6,7 @@ requests==2.34.2
 httpx==0.29.0
 
 # ファイル処理
-python-multipart==0.0.34
+python-multipart==0.0.37
 
 # その他
 python-dotenv==1.2.4
