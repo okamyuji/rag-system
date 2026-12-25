@@ -1,6 +1,6 @@
 # RAG Service依存関係（Ollama専用・Python 3.13対応）
-fastapi==0.168.0
-uvicorn==0.56.0
+fastapi==0.168.3
+uvicorn==0.58.0
 pydantic==2.14.4
 httpx==0.29.0
 loguru==0.8.0
@@ -11,4 +11,4 @@ tiktoken==0.14.0
 numpy==2.5.5
 
 # その他
-python-multipart==0.0.34
+python-multipart==0.0.37
