@@ -1,5 +1,5 @@
 # Web UI
-streamlit==1.68.0
+streamlit==1.69.0
 
 # HTTP クライアント
 requests==2.34.2
@@ -9,4 +9,4 @@ httpx==0.29.0
 python-multipart==0.0.37
 
 # その他
-python-dotenv==1.2.4
+python-dotenv==1.2.5
